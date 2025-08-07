@@ -1,0 +1,12 @@
+# Arquivos de banco de dados
+*.sqlite3
+
+# Ambiente virtual
+venv/
+
+# Arquivos de bytecode do Python
+__pycache__/
+*.pyc
+
+# Arquivos de IDEs como VS Code
+.vscode/

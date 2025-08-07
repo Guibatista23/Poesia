@@ -1,0 +1,32 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Loja de Poesias</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <header>
+        <h1>Loja de Poesias</h1>
+        <p>Encontre a poesia perfeita para sua alma.</p>
+    </header>
+
+    <main class="poesias-container">
+        {% for poesia in poesias %}
+        <div class="poesia-card">
+            <h2>{{ poesia.titulo }}</h2>
+            <p class="autor">por {{ poesia.autor }}</p>
+            <p class="preco">R$ {{ poesia.preco }}</p>
+            <a href="#" class="btn-comprar">Comprar</a>
+        </div>
+        {% empty %}
+        <p>Nenhuma poesia disponível no momento.</p>
+        {% endfor %}
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Loja de Poesias</p>
+    </footer>
+</body>
+</html>
